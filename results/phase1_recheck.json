@@ -1,0 +1,326 @@
+{
+ "update": "2026-12-28 16:31 KST",
+ "source": "research/conjecture-93/data/eukprot/EP01124_Arcella_intermedia.fasta",
+ "eukprot_ep01124": {
+  "n_proteins": 37366,
+  "total_aa": 13135759,
+  "total_chars_including_stop": 13156747,
+  "motif1_proteins": 2856,
+  "motif2_proteins": 406,
+  "motif2_sites": 408,
+  "motif2_expected_sites_pooled_composition": 50.52,
+  "motif2_enrichment": 8.08,
+  "note": "Independent re-scan of the EukProt v3 EP01124 FASTA (37,366 ORFs); Phase-1 report gave 406 proteins and expectation 50.7 (8.0x). total_aa excludes terminal stop symbols (total_chars_including_stop includes them)."
+ },
+ "proteins": {
+  "P021970": {
+   "accession": "EP01124_Arcella_intermedia_P021970",
+   "length_aa": 507,
+   "wyr_1based": 336,
+   "motif1_1based": [],
+   "motif2_1based": [
+    432
+   ],
+   "units_start_1based": 2,
+   "n_units": 20,
+   "unit_sequences": [
+    "FIGLCEKEAPGLLRT",
+    "QHTSLKQHNQQKGTV",
+    "NLNANVNAKAARNRD",
+    "YYEKNKEARKEKRRE",
+    "YYLRNKAVINKKNQE",
+    "NYEANKELIKEQRRQ",
+    "YYNLNKLSIRERHKE",
+    "YNLKHADQAKELQKR",
+    "YRTVNRPKIKNMQKE",
+    "YYLKNKEALREKRKS",
+    "YYNNNKHALKESFKR",
+    "YCLEKGPTIKHKQKI",
+    "YRTYNKAIIKSLMAQ",
+    "YRINNRQAIKEMSRK",
+    "YYFQNKDTMNEANRL",
+    "YRLENKGPVKEREMR",
+    "YRLENKDLINMRSRL",
+    "YYLHHKDKIRKAWIQ",
+    "YYNDNKEAIRLKMKN",
+    "NYLKHKEDRRIFFLT"
+   ],
+   "lag15_phase_scan_blosum62": [
+    4.211,
+    1.579,
+    -1.0,
+    -0.368,
+    3.211,
+    2.211,
+    -0.158,
+    -0.316,
+    1.526,
+    1.842,
+    1.0,
+    0.316,
+    -0.421,
+    1.316,
+    -0.316
+   ],
+   "phase0_value": 4.211,
+   "max_other_phase_value": 3.211,
+   "n_negative_phases": 6,
+   "shuffle_control_200": {
+    "n_shuffle": 200,
+    "seed": 93,
+    "mean": -0.514,
+    "sd": 0.118,
+    "min": -0.789,
+    "max": -0.112
+   }
+  },
+  "P027270": {
+   "accession": "EP01124_Arcella_intermedia_P027270",
+   "length_aa": 427,
+   "wyr_1based": 236,
+   "motif1_1based": [
+    323
+   ],
+   "motif2_1based": [
+    334
+   ],
+   "units_start_1based": 3,
+   "n_units": 13,
+   "unit_sequences": [
+    "VKRCAVSYQHGLKGV",
+    "EGLSKDEKSREWHRV",
+    "YRLENRPALREKGRL",
+    "YRLRHREAINAKRKA",
+    "YRKSHKETLKEQNKR",
+    "YRQENKQTIQEINKN",
+    "YRNTHKEAIKTLLQH",
+    "YYHKNKIAIKEKNKQ",
+    "YYLRNRENIMERMRE",
+    "YGEKHRGAKRARGRE",
+    "YYECNRERIKARQRD",
+    "YYVHNVLVVRERSKE",
+    "YRVRNKAVVDEKNRL"
+   ],
+   "lag15_phase_scan_blosum62": [
+    5.5,
+    1.667,
+    0.583,
+    -0.5,
+    2.583,
+    2.0,
+    -0.583,
+    0.5,
+    1.417,
+    1.0,
+    1.333,
+    1.417,
+    -0.917,
+    2.75,
+    1.0
+   ],
+   "phase0_value": 5.5,
+   "max_other_phase_value": 2.75,
+   "n_negative_phases": 3,
+   "shuffle_control_200": {
+    "n_shuffle": 200,
+    "seed": 932,
+    "mean": -0.475,
+    "sd": 0.152,
+    "min": -0.861,
+    "max": -0.033
+   }
+  }
+ },
+ "p021970_vs_ribeiro2020": {
+  "ribeiro_fasta": "ribeiro_Am_tu_Aint_XX_Arceint_ORF.NoPartial.FinalTrans.AA.fasta",
+  "exact_contains_P021970_12_507": [
+   "Am_tu_Aint_Contig_6905_length_1488_Arceint_OG5_228870"
+  ],
+  "n_matches": 1,
+  "identity": "100%",
+  "note": "P021970[12:507] (0-based) = 495 aa; identical to Ribeiro 2020 Contig_6905 ORF (independent assembly)."
+ },
+ "phase1_snapshot": {
+  "family_detection_EukProt": {
+   "motif2_proteins": 406,
+   "motif2_distinct_trinity_genes": 247,
+   "motif2_complete_ORFs": 106,
+   "periodicity_15aa_run_ge5_proteins": 119,
+   "periodicity_15aa_distinct_genes": 69,
+   "periodicity_15aa_complete_ORFs": 34,
+   "criterion": "45-aa sliding window mean BLOSUM62(a[i],a[i+15]) >= 0.5 for >=5 consecutive window starts",
+   "representatives": {
+    "P021970": {
+     "eukprot_id": "EP01124_Arcella_intermedia_P021970",
+     "trinity": "TRINITY_DN3174_c0_g3_i1",
+     "orf_type": "complete len:508 (+), score=90.14, 64-1587(+)",
+     "length_aa_no_stop": 507,
+     "array": "residues 2-301 (1-based) = 20 units x 15 aa (0-based 1..300)",
+     "linker": "0-based 301..334 = 34 aa",
+     "nuclease_like_domain": "0-based 335..507 = 172 aa (starts WYR at 335)",
+     "motif2_pos_0based": 431,
+     "motif1": null,
+     "ribeiro_match": "Am_tu_Aint_Contig_6905_length_1488_Arceint_OG5_228870 (495 aa) == P021970[12:507], 100% identical"
+    },
+    "P027270": {
+     "eukprot_id": "EP01124_Arcella_intermedia_P027270",
+     "trinity": "TRINITY_DN5296_c0_g1_i2",
+     "orf_type": "complete len:446 (-), score=97.83, 6-1289(-)",
+     "length_aa_no_stop": 427,
+     "array": "0-based 2..197 = 13 units x 15 aa",
+     "linker": "to WYR at 0-based 235 (~23-33 aa)",
+     "nuclease_like_domain": "0-based 235..427 = 193 aa",
+     "motif1_pos_0based": 322,
+     "motif2_pos_0based": 333
+    }
+   }
+  },
+  "motif_scans": {
+   "regex_motif1": "E[LMIVF]D[IVL]",
+   "regex_motif2": "[ALIV][FILVM]E[YF][QNHD]G",
+   "Ribeiro_AA_13049": {
+    "motif1_proteins": 861,
+    "motif1_expected_sites_by_composition": 974.2,
+    "motif2_proteins": 15,
+    "motif2_expected_sites_by_composition": 17.1,
+    "both": 2,
+    "verdict": "at/below chance"
+   },
+   "EukProt_EP01124_37366": {
+    "motif1_proteins": 2856,
+    "motif1_expected_sites_by_composition": 2949.7,
+    "motif2_proteins": 406,
+    "motif2_expected_sites_by_composition": 50.7,
+    "motif2_enrichment": 8.0,
+    "both": 211,
+    "verdict": "motif2 8x enriched -> family present"
+   },
+   "Sexangularia_HBGL01_15588": {
+    "motif1_proteins": 639,
+    "motif1_expected_sites_by_composition": 735,
+    "motif2_proteins": 5,
+    "motif2_expected_sites_by_composition": 10,
+    "verdict": "no enrichment"
+   }
+  },
+  "hmm_searches": {
+   "PF08373_RAP_domain": {
+    "annotation": "RAP domain (58 aa model)",
+    "hits_E1e-5_GIBP01_orfs": 0,
+    "hits_E1e-5_EP01124": 0,
+    "best_permissive_GIBP01_orfs": {
+     "orf": "GIBP01003984_s1_f0_0_1101",
+     "score": 15.3,
+     "evalue": 0.073
+    },
+    "verdict": "no significant RAP-domain homolog"
+   },
+   "PF24308_DUF7487": {
+    "annotation": "DUF7487 repeat (235 aa model; conjecture #59)",
+    "hits_E1e-5_GIBP01_orfs": 0,
+    "hits_E1e-5_EP01124": 0,
+    "verdict": "no DUF7487 homolog"
+   }
+  },
+  "database_searches": {
+   "NCBI_nuccore_Arcella_intermedia": {
+    "count": 20,
+    "content": "1 TSA master (GIBP) + 19 small 18S/NAD9-NAD7 fragments (<1.2 kb); no 62.7-kb mitogenome"
+   },
+   "NCBI_protein_Arcella_intermedia": {
+    "count": 0
+   },
+   "NCBI_assembly_Arcella_intermedia": {
+    "count": 0
+   },
+   "NCBI_nuccore_Arcella_uspiensis": {
+    "count": 0
+   },
+   "UniProt_Arcella_intermedia": {
+    "count": 0
+   },
+   "UniProt_Arcella_uspiensis": {
+    "count": 0
+   },
+   "AFDB_Arcella": {
+    "count": 0,
+    "note": "no UniProt entry -> no AFDB model"
+   },
+   "TSA_Arcellinida": {
+    "count": 16942,
+    "breakdown": "GIBP01 12718 (A. intermedia) + HBGL01 16940 (Sexangularia sp. CB-2014); 401 records? overlap check: total TSA records in nuccore = 1 + 16941"
+   },
+   "ENA_assemblies_linked_to_93_bioprojects": {
+    "count": 0,
+    "note": "only 5 Burkholderiaceae MAGs from PRJNA1306690 (unrelated)"
+   },
+   "RCSB_sequence_search_P021970": {
+    "http_status": 204,
+    "hits": 0,
+    "note": "no PDB polymer entity at >=25% identity / E<=1"
+   }
+  },
+  "public_datasets": {
+   "tsa_GIBP01": {
+    "accession": "GIBP00000000.1 (GIBP01000001-GIBP01012718)",
+    "source": "ENA FTP GIBP01.fasta.gz; NCBI TSA",
+    "n_sequences": 12718,
+    "total_nt": 12496173,
+    "min_nt": 200,
+    "median_nt": 793,
+    "max_nt": 10275,
+    "gc_percent": 44.03,
+    "bioproject": "PRJNA515423 (38 runs, SRR8447366-SRR8447403)",
+    "paper": "Ribeiro et al. 2020 J Eukaryot Microbiol doi:10.1111/jeu.12788 (PMID 31971327)",
+    "assembly_method": "rnaSPAdes 0.1-1",
+    "assembly_name": "Am_tu_Aint_XX_Arceint_ORF.NoPartial.FinalTrans.NTD_genenames",
+    "note": "assembly name says ORF.NoPartial — partial ORFs were filtered out (paper: translating and removing partial sequences)"
+   },
+   "ribeiro_github_ORFs": {
+    "repo": "GiuliaRibeiro/Denovo_transcriptome_Arcella (master)",
+    "AA_fasta": "Am_tu_Aint_XX_Arceint_ORF.NoPartial.FinalTrans.AA.fasta",
+    "n_proteins": 13049,
+    "total_aa": 4174896,
+    "no_stop_codons": true,
+    "min_aa": 27,
+    "median_aa": 257,
+    "max_aa": 3424,
+    "eggnog_annotated_rows": 11546
+   },
+   "eukprot_v3_EP01124": {
+    "file": "EP01124_Arcella_intermedia.fasta (EukProt TCS tarball, Figshare 21586065 / article 12417881 v3)",
+    "metadata": "EP01124 Arcella_intermedia; source run SRR5396453 (PRJNA380424); assemble mRNA, translate mRNA (Trinity)",
+    "n_proteins": 37366,
+    "total_aa": 13156747,
+    "complete_ORFs": 12258,
+    "internal_ORFs": 11510,
+    "median_aa": 259,
+    "max_aa": 4304
+   },
+   "sexangularia_tsa_HBGL01": {
+    "accession": "HBGL00000000.1 (HBGL01000001-HBGL01016940)",
+    "n_sequences": 16940,
+    "primary_ORFs": 15588,
+    "total_aa": 4923837,
+    "purpose": "outgroup Arcellinida transcriptome check"
+   },
+   "sra_runs": {
+    "n_runs_cited": 21,
+    "total_fastq_bytes": 183925101549,
+    "total_GB": 183.93,
+    "table": "data/ena_runs_93.tsv",
+    "note": "local assembly infeasible: 4 CPU / 4 GB RAM (MemTotal 4023792 kB)"
+   }
+  }
+ },
+ "phase1_reported_values": {
+  "motif2_proteins": 406,
+  "motif2_expected": 50.7,
+  "motif2_enrichment": 8.0,
+  "blosum62_phase0": 4.21,
+  "shuffle_mean_minus": 0.53,
+  "phase1_statement_other_offsets_le_1_7": true,
+  "recheck_max_other_phase_p021970": 3.211,
+  "recheck_note": "Recheck confirms the dominant phase (+4.21) and shuffle control (~-0.5), but two secondary phases are also positive (+3.21, +2.21 at offsets 4 and 5), so the Phase-1 wording 'other offsets <= +1.7' is corrected here; the 15-aa periodicity conclusion is unchanged."
+ }
+}
