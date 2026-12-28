@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 업데이트: 2026-12-28 16:31 KST
+# 업데이트: 2026-12-28 20:26 KST
 """05_write_manuscript_md.py — write MANUSCRIPT.md (English) for the #93 audit from results/verified_numbers.json."""
 import json
 import os
@@ -62,7 +62,7 @@ A("**Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https:/
 A("**DOI:** DOI pending (local build) — this package has not been published, pushed or deposited; the companion methodology preprint is [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)  ")
 A("**Status:** local preprint build — single local git commit; no GitHub push, no Release, no Zenodo deposit  ")
 A("**Licence:** text, tables, figures CC BY 4.0 (`LICENSE`, `LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)  ")
-A("**Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/verified_numbers.json` · `results/models_20.csv` · `results/comparisons.csv` · `results/phase1_recheck.json` · `figures/` · `inputs/` · `scripts/` · `docs/phase1-audit-2026-12-28.md`\n")
+A("**Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/verified_numbers.json` · `results/models_30.csv` · `results/comparisons.csv` · `results/phase1_recheck.json` · `figures/` · `inputs/` · `scripts/` · `docs/phase1-audit-2026-12-28.md`\n")
 A("> **AlphaFold Server Output Terms of Use** apply to all AF3-derived numbers and figures (<https://alphafoldserver.com/output-terms>). No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed.\n")
 A("---\n")
 

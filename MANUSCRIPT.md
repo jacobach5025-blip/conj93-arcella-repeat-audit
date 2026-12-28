@@ -1,11 +1,11 @@
 # Independent computational audit of Claude Conjecture #93 — *Arcella intermedia* 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap)
 
-**업데이트: 2026-12-28 16:45 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25709392)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**  
+**업데이트: 2026-12-28 20:26 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25709392); header typo fix 2026-12-28 20:26 KST (`results/models_20.csv` → `results/models_30.csv`)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**  
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)  
 **DOI:** [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391); Zenodo record <https://zenodo.org/records/25709392>) — companion methodology preprint [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)  
 **Status:** public preprint — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit), Release `v1.0.0` (id 500508616); Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0)  
 **Licence:** text, tables, figures CC BY 4.0 (`LICENSE`, `LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)  
-**Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/verified_numbers.json` · `results/models_20.csv` · `results/comparisons.csv` · `results/phase1_recheck.json` · `figures/` · `inputs/` · `scripts/` · `docs/phase1-audit-2026-12-28.md`
+**Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/verified_numbers.json` · `results/models_30.csv` · `results/comparisons.csv` · `results/phase1_recheck.json` · `figures/` · `inputs/` · `scripts/` · `docs/phase1-audit-2026-12-28.md`
 
 > **AlphaFold Server Output Terms of Use** apply to all AF3-derived numbers and figures (<https://alphafoldserver.com/output-terms>). No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed.
 
@@ -34,7 +34,7 @@
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
 | DOI | [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392) (v1.0.0 Version DOI) · [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391) (Concept DOI) · companion methodology preprint [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162) |
 | Status | Public preprint — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit), Release `v1.0.0` (id 500508616); Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0) |
-| **업데이트** | **업데이트: 2026-12-28 16:45 KST** |
+| **업데이트** | **업데이트: 2026-12-28 20:26 KST** |
 | Data date | 2026-12-28 (KST): Phase-1 snapshot (13:45–14:16 KST) + AF3 outputs (P021970 three arms; P027270 full apo and helix-swap; 6 folders × 5 models) |
 | Conjecture | Claude Conjecture #93, Version 1, released 2026-12-17T16:19:47Z, status conjecture (Open), content_sha256 `15046e6a66e90ce663ce717923eee8cf71f60970213826a82d094e97558aee7f` |
 | Representative proteins | `EP01124_Arcella_intermedia_P021970` (507 aa; 20 × 15-aa array; WYR 336; motif2 432) · `EP01124_Arcella_intermedia_P027270` (427 aa; 13 × 15-aa array; WYR 236; motif1 323; motif2 334) |
@@ -408,5 +408,5 @@ F = P021970 full apo (93001); H = P021970 helix-swap (93002); S = P021970 array-
 
 ---
 
-*업데이트: 2026-12-28 16:45 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · All numbers recomputed by `scripts/01_analyze_af3_30models.py` into `results/verified_numbers.json`.*
+*업데이트: 2026-12-28 20:26 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · header typo fix (`results/models_20.csv` → `results/models_30.csv`) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · All numbers recomputed by `scripts/01_analyze_af3_30models.py` into `results/verified_numbers.json`.*
 
