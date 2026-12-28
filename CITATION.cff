@@ -1,10 +1,54 @@
-# 업데이트: 2026-12-28 16:45 KST
-# Status: published preprint — GitHub Release v1.0.0 (id 500508616) · Zenodo record 25709392 (v1.0.0) · Version DOI 10.5281/zenodo.25709392 · Concept DOI 10.5281/zenodo.25709391
+# 업데이트: 2026-12-28 22:00 KST
+# Status: v1.1.0 local major revision (not pushed; v1.0.0 Release and existing DOI unchanged; no v1.1.0 Release or Zenodo record) · Published record v1.0.0 — GitHub Release v1.0.0 (id 500508616) · Zenodo record 25709392 (v1.0.0) · Version DOI 10.5281/zenodo.25709392 · Concept DOI 10.5281/zenodo.25709391
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; published preprint; Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391; Zenodo record https://zenodo.org/records/25709392; GitHub Release v1.0.0; not yet peer reviewed) and the prior work it builds on: Claude Conjecture #93 (Version 1, 2026-12-17; https://conjectures.claude.com/genome-gazing/93), EukProt v3 (EP01124), the Ribeiro 2020 Arcella intermedia transcriptome, and the author's Phase-1 audit report (docs/phase1-audit-2026-12-28.md). Companion methodology preprint: doi:10.5281/zenodo.25705162."
+message: "If you use this manuscript, dataset or code, please cite this record (version 1.1.0 is a local major revision, not yet deposited; the published record is v1.0.0, preprint; Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391; Zenodo record https://zenodo.org/records/25709392; GitHub Release v1.0.0; not yet peer reviewed) and the prior work it builds on: Claude Conjecture #93 (Version 1, 2026-12-17; https://conjectures.claude.com/genome-gazing/93), EukProt v3 (EP01124), the Ribeiro 2020 Arcella intermedia transcriptome, and the author's Phase-1 audit report (docs/phase1-audit-2026-12-28.md). Companion methodology preprint: doi:10.5281/zenodo.25705162."
 type: software
-title: "Independent computational audit of Claude Conjecture #93 — Arcella intermedia 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap + P021970 domain-only)"
+title: "Independent computational audit of Claude Conjecture #93 — Arcella intermedia 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap + P021970 domain-only) + Phase-3 independent sequence-axis rounds 1–4 and closure of the sequence axis"
 abstract: >-
+  v1.1.0 local major revision (not pushed; v1.0.0 Release and existing DOI
+  10.5281/zenodo.25709392 unchanged; no v1.1.0 Release or Zenodo record;
+  업데이트: 2026-12-28 22:00 KST). Adds §4 — Phase-3 independent sequence-axis
+  rounds 1–4 (2026-12-28): P021970 adjacent-repeat exact identity 76 vs random
+  expectation 66.41 (+14.4%), Helix Swap 61 (lower 18.89%), one-sided
+  p = 0.05388 (both ends fixed 0.17214), not significant; P027270 58 vs 42.62
+  (+36.1%), Helix Swap 39 (lower 25.64%), exact DP permutation over all
+  13! = 6,227,020,800 orders p = 0.000971 (both ends 0.003556; first 2 fixed
+  0.019111; first 3 fixed 0.035606; first 2 removed 0.043717; first 3 removed
+  0.052159; first 4 removed 0.050072; Bonferroni 8 tests 0.00777 / both ends
+  0.02845; 56 tests ~0.0544 -> exploratory only); Lag-1 − Lag-2 decay D:
+  P027270 +0.833 with all 9 conditions p > 0.05 (full 0.07828; first 3 removed
+  0.28296; first 4 removed 0.34691), P021970 −0.111 (p = 0.60559); mathematical
+  score decomposition (not causal) P027270 excess +15.385 = terminal +2.930
+  (19.05%; N +3.510, C −0.580) + residual +12.455 (80.95%), P021970 terminal
+  43.29%; Phase-1 selection bias stated (45-aa sliding-window lag-15 BLOSUM62
+  >= 0.5 for >= 5 windows); new EukProt v3 EP01124 homologs 175 ORFs / 124
+  Trinity genes, primary N >= 10 = 33 genes (seed 930301, 100,000 permutations,
+  first two units removed): Primary 33 Lag-1 5.0051, Lag-2 4.8439, D = +0.1613,
+  21/33 positive, p = 0.10278; DOM 14 Lag-1 5.0638, Lag-2 4.8873, D = +0.1764,
+  9/14 positive, p = 0.17966 (both not significant; DOM boundary rule R still
+  uses lag-15 BLOSUM62; 6 genes — 2 DOM — sensitive to the representative-ORF
+  tie rule); starts_M = 1 follow-up (n = 16): 31/33 (93.9%) unit-1 mismatch >
+  internal (median 14.143 vs 10.255, +3.464), starts_M = 1 16/16 (100%) 14.00
+  vs 10.59 (+3.47; starts_M = 0 17 genes 14.14 vs 10.25, 15/17); consensus match
+  unit 1 1.00 (6/16 at 0/15), unit 2 3.00, internal 7.94 (LOO 6.34; 14/16);
+  cross-gene mean exact match vs composition-preserving random expectation:
+  unit 1 0.975 vs 0.883 (>=5-position matching pairs only among YY-repeat-start
+  P001373, P029416, P007808), unit 2 1.492 vs 1.048, internal 3.342 vs 1.313;
+  only P023380 starts its array at ORF start 0 (other 15 start 3-96 aa
+  downstream); sequence axis closed pending independent structural information.
+  Also applies Major Revision terminology/statistics corrections: single-seed
+  pseudo-replication (5 diffusion samples per condition = effective n = 1 per
+  condition; condition and seed effects not separable) stated first; 5/5-type
+  separations demoted to exploratory descriptive separation; stabilisation/
+  collapse/binding wording replaced by prediction-confidence increase/decrease;
+  P021970 full-apo array-array PAE 21.9-22.4 A stated as itself high;
+  ranking_score inversion framed as an expected rank-interface-metric
+  discordance under the official formula 0.8*ipTM + 0.2*pTM +
+  0.5*fraction_disordered - 100*has_clash (not an algorithm defect);
+  has_clash = 0.0 framed against the official global clash threshold (>50% of
+  chain residues or >100 clashing atoms); useStructureTemplate=false clarified
+  as inference-time template blocking only (MSA and learned memory retained).
+  AF3 30-model numbers, results CSV/JSON and figures unchanged.
   Independent computational audit of Claude Conjecture #93 (helical-repeat proteins of
   some testate amoebae may mark sites where editing adds adenosines to mitochondrial
   RNA; Version 1, 2026-12-17, status conjecture/Open). Phase 1 re-verifies 45/45 claim
@@ -17,44 +61,51 @@ abstract: >-
   Ribeiro 2020 assembly ORF Contig_6905 (P021970[12:507]), and has no structural
   template. A second complete homolog P027270 (427 aa; 13 x 15-aa array; WYR at 236)
   was used for two independent replication arms. Phase 2: six AlphaFold Server v3
-  single-chain jobs x 5 models = 30 models, all useStructureTemplate=false (0
+  single-chain jobs x 5 models = 30 models, all useStructureTemplate=false
+  (inference-time template blocking only; MSA and learned model memory retained; 0
   templates/ directories; 0 _ma_template rows in 30/30 mmCIF; chain A verified per
   model = input sequence 507/427/172 aa): P021970 full apo (seed 93001), P021970
   helix-swap (20 units reordered, same multiset/composition; 93002), P021970
   array-shuffle (array residues shuffled; 93003), P027270 full apo (93004), P027270
   helix-swap (13 units reordered; 93005), and P021970 domain-only (residues 336-507,
-  172 aa; 93007). Results: (1) P021970 three-arm ladder — array pLDDT
+  172 aa; 93007). Results (exploratory descriptive separations; single seed per
+  condition, effective n = 1 per condition): (1) P021970 three-arm ladder — array pLDDT
   73.78-75.66 -> 75.30-75.81 (helix-swap, not separated) -> 46.49-47.86
-  (array-shuffle, -27.7 on means, complete 5/5 separation); PAE array-array median
-  21.90-22.40 -> 27.30-27.90 (+5.4 A, 5/5 separated) -> 29.30-30.30 A; domain pLDDT
-  85.88-87.31 / 87.00-87.51 / 79.92-81.44; domain-domain PAE 3.00-3.30 /
-  3.00-3.10 / 3.50-3.80 A; array-domain PAE 30.80-31.50 A (no docking); pTM
+  (array-shuffle, -27.7 on means; exploratory descriptive separation 5/5); PAE
+  array-array median 21.90-22.40 -> 27.30-27.90 (+5.4 A) -> 29.30-30.30 A (the
+  21.90-22.40 A full-apo baseline is itself high); domain pLDDT 85.88-87.31 /
+  87.00-87.51 / 79.92-81.44; domain-domain PAE 3.00-3.30 / 3.00-3.10 / 3.50-3.80 A;
+  array-domain PAE 30.80-31.50 A (domain not predicted to pack on the array); pTM
   0.41-0.43 / 0.41-0.42 / 0.40-0.41. (2) P027270 full apo — array pLDDT 82.63-83.68,
-  PAE array-array 12.70 A in 5/5 models; domain 81.71-82.18; array-domain PAE
-  29.40-29.50 A. (3) P027270 helix-swap — array pLDDT 79.51-80.09 (-3.5, 5/5
-  separated), PAE array-array 21.30-21.50 A (+8.6-8.8 A, complete 5/5 separation):
-  the helix-swap PAE separation is reproduced in 2/2 homologs. (4) P021970
-  domain-only folds confidently alone (pTM 0.70-0.73; pLDDT 81.19-82.08; PAE
-  domain-domain 7.50-8.40 A) but is -5.2 pLDDT lower and +4.5-5.4 A looser than the
-  same domain inside the full-length arm (85.88-87.31; 3.00-3.30 A; both 5/5
-  separated), statistically at the array-shuffle-domain level (not separated):
-  the repeat array/linker indirectly stabilises the WYR domain. (5) ranking_score
-  disorder trap — single-chain ranking_score = pTM + 0.5*fraction_disordered -
-  100*has_clash (max |residual| 0.01 across 30 models); collapsed array-shuffle
-  m0-m2 (fraction_disordered 0.43-0.46; array pLDDT 46.5-47.3) receive ranking_score
+  PAE array-array 12.70 A in all 5 sampled models; domain 81.71-82.18; array-domain
+  PAE 29.40-29.50 A. (3) P027270 helix-swap — array pLDDT 79.51-80.09 (-3.5), PAE
+  array-array 21.30-21.50 A (+8.6-8.8 A): the array-array PAE order effect is seen
+  in 2/2 homologs. (4) P021970 domain-only is predicted with high confidence alone
+  (pTM 0.70-0.73; pLDDT 81.19-82.08; PAE domain-domain 7.50-8.40 A) but is -5.2
+  pLDDT lower and +4.5-5.4 A looser than the same domain inside the full-length arm
+  (85.88-87.31; 3.00-3.30 A; exploratory descriptive separation 5/5), statistically
+  at the array-shuffle-domain level (not separated): the repeat array/linker is
+  associated with higher WYR-domain prediction confidence. (5) ranking_score
+  disorder-term discordance (official formula, not an algorithm defect):
+  single-chain ranking_score = 0.8*ipTM + 0.2*pTM + 0.5*fraction_disordered -
+  100*has_clash with ipTM NaN -> pTM + 0.5*fraction_disordered - 100*has_clash
+  (max |residual| 0.01 across 30 models); low-confidence array-shuffle m0-m2
+  (fraction_disordered 0.43-0.46; array pLDDT 46.5-47.3) receive ranking_score
   0.62-0.63, above all P021970 full-apo (0.54-0.56), P027270 full-apo (0.57-0.61)
-  and P027270 helix-swap (0.57-0.62) models; only the well-folded domain-only arm
-  (0.71-0.74) scores higher. (6) Clash audit — has_clash 0.0 in 30/30 models and 0
-  non-bonded heavy-atom pairs <2.0 A (minimum 2.08-2.53 A). Not tested: target
-  binding (16-18 nt upstream target sequence, 408 editing sites, 62.7-kb mitogenome
-  are not public), RNA vs dsDNA, shifted-site control, recognition code; no wet-lab
-  data; not peer reviewed. Published preprint (v1.0.0; Version DOI 10.5281/zenodo.25709392;
-  Concept DOI 10.5281/zenodo.25709391).
+  and P027270 helix-swap (0.57-0.62) models; only the well-predicted domain-only arm
+  (0.71-0.74) scores higher. (6) Clash audit — has_clash 0.0 in 30/30 models under
+  the official global clash threshold (>50% of chain residues or >100 clashing
+  atoms), and 0 non-bonded heavy-atom pairs <2.0 A (minimum 2.08-2.53 A). Not tested:
+  target recognition (16-18 nt upstream target sequence, 408 editing sites, 62.7-kb
+  mitogenome are not public), RNA vs dsDNA, shifted-site control, recognition code;
+  no wet-lab data; not peer reviewed. Published record: v1.0.0 (Version DOI
+  10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391); v1.1.0 is a local
+  major revision not yet deposited.
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
     orcid: "https://orcid.org/0009-0007-7658-6561"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-28
 license: CC-BY-4.0
 keywords:
@@ -72,18 +123,21 @@ keywords:
   - helix-unit swap
   - array shuffle
   - domain-only construct
-  - ranking_score disorder trap
+  - ranking_score disorder-term discordance
+  - exploratory descriptive separation
+  - Phase-3 sequence axis
+  - sequence-axis closure
   - structural audit
-# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25709392 — Concept DOI (all versions): 10.5281/zenodo.25709391 — Zenodo record (v1.0.0): https://zenodo.org/records/25709392 — GitHub: https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit — Release v1.0.0 (id 500508616): https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 16:45 KST
+# v1.1.0 (this local revision) — published record and DOI unchanged: v1.0.0 Version DOI 10.5281/zenodo.25709392 — Concept DOI (all versions) 10.5281/zenodo.25709391 — Zenodo record (v1.0.0) https://zenodo.org/records/25709392 — GitHub https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit — Release v1.0.0 (id 500508616) https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 22:00 KST
 doi: "10.5281/zenodo.25709392"
 url: "https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25709392"
-    description: "Version DOI of v1.0.0 (this version; Zenodo record 25709392)"
+    description: "Version DOI of v1.0.0 (published record; unchanged in the local v1.1.0 revision; Zenodo record 25709392)"
   - type: doi
     value: "10.5281/zenodo.25709391"
-    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+    description: "Concept DOI (all versions; resolves to the latest published version, v1.0.0)"
   - type: url
     value: "https://zenodo.org/records/25709392"
     description: "Zenodo record (v1.0.0)"
@@ -110,4 +164,4 @@ references:
   - type: software
     title: "Independent Computational Auditing of AI-Generated Biological Conjectures: A 13-Preprint Protocol, Failure-Mode Taxonomy, and Corpus (companion methodology preprint)"
     doi: "10.5281/zenodo.25705162"
-# 업데이트: 2026-12-28 16:45 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+# 업데이트: 2026-12-28 22:00 KST · v1.1.0 local major revision (v1.0.0 published record unchanged: Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391; no v1.1.0 Release or Zenodo record) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

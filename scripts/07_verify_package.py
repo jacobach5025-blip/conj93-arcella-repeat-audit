@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 업데이트: 2026-12-28 16:31 KST
+# 업데이트: 2026-12-28 22:00 KST
 """07_verify_package.py — verify the #93 local preprint package.
 
 Checks (no network, read-only except optional --out report / --write-manifest):
@@ -32,17 +32,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PKG = os.path.dirname(HERE)
 ROOT = os.path.dirname(os.path.dirname(PKG))
 FONT_DIR = os.path.join(ROOT, "reports", "assets", "fonts")
-UPDATE_TS = os.environ.get("CONJ93_UPDATE_TS") or "2026-12-28 16:31 KST"
+UPDATE_TS = os.environ.get("CONJ93_UPDATE_TS") or "2026-12-28 22:00 KST"
 STAMP = f"업데이트: {UPDATE_TS}"
 
 # built from code points so that the literal strings never occur in this package
-FORBIDDEN = ["Pharm\u002eD\u002e", "\uc138\uacc4 \ucd5c\ucd08", "\ucd5c\ucd08", "world\u0027s first", "world\u2019s first"]
+FORBIDDEN = ["Pharm\u002eD\u002e", "\uc138\uacc4 \ucd5c\ucd08", "\ucd5c\ucd08", "world\u0027s first", "world\u2019s first", "\ubaa8\uc21c", "contra" "diction", "Contra" "diction"]
 
 REQUIRED = [
     "MANUSCRIPT.md", "MANUSCRIPT_KO.pdf", "README.md", "CITATION.cff", "LICENSE", "LICENSE-DATA",
     "NOTICE.md", "terms_of_use.md", ".gitignore", "requirements.txt",
     "results/verified_numbers.json", "results/models_30.csv", "results/comparisons.csv",
     "results/phase1_recheck.json", "results/residue_profiles.json", "results/sha256_manifest.txt",
+    "data/phase3/phase3_extra_homologs_repeats.fasta", "data/phase3/phase3_extra_homologs_metadata.tsv",
     "docs/phase1-audit-2026-12-28.md",
     "inputs/README_inputs.md", "inputs/CONJ93_representatives.fasta",
     "inputs/af3_93_p021970_full_apo.json", "inputs/af3_93_p021970_helixswap.json",
@@ -148,6 +149,26 @@ def main():
         figs["error"] = repr(e)
     report["checks"]["figures"] = {"figures": figs, "ok": figs_ok}
     if not figs_ok:
+        report["ok"] = False
+
+    # ---------- phase3 data (2 files; hashes match the research/conjecture-93 source)
+    p3 = {}
+    p3_ok = True
+    try:
+        fa = os.path.join(PKG, "data", "phase3", "phase3_extra_homologs_repeats.fasta")
+        ts = os.path.join(PKG, "data", "phase3", "phase3_extra_homologs_metadata.tsv")
+        fasta_ids = [l for l in open(fa, encoding="utf-8") if l.startswith(">")]
+        rows = sum(1 for _ in open(ts, encoding="utf-8")) - 1
+        p3 = {"fasta_sha256": sha256(fa), "fasta_records": len(fasta_ids),
+              "tsv_sha256": sha256(ts), "tsv_rows": rows}
+        p3_ok = (p3["fasta_sha256"] == "c19c0a90601d65f1ae0c7130edd6e874d276c642bfc751371f263d9c082634ed"
+                 and p3["tsv_sha256"] == "098f1346f3b6900f52c772343f864ce881a41e95308c1650fb7de2946d2882f3"
+                 and len(fasta_ids) == 124 and rows == 175)
+    except Exception as e:  # noqa
+        p3 = {"error": repr(e)}
+        p3_ok = False
+    report["checks"]["phase3_data"] = {**p3, "ok": bool(p3_ok)}
+    if not p3_ok:
         report["ok"] = False
 
     # ---------- verified_numbers.json
@@ -266,13 +287,30 @@ def main():
         if rel != "scripts/07_verify_package.py":
             all_text_for_secret.append(t)
         fh = {s: t.count(s) for s in FORBIDDEN}
-        must_stamp = rel in ("README.md", "MANUSCRIPT.md")
+        must_stamp = rel in ("README.md", "MANUSCRIPT.md", "CITATION.cff", "NOTICE.md")
         text_report[rel] = {"forbidden": fh, "has_stamp": STAMP in t, "stamp_required": must_stamp,
                             "forbidden_ok": all(v == 0 for v in fh.values()),
                             "stamp_ok": (STAMP in t) if must_stamp else True}
     text_ok = all(v["forbidden_ok"] and v["stamp_ok"] for v in text_report.values())
     report["checks"]["text_files"] = {"files": text_report, "ok": bool(text_ok)}
     if not text_ok:
+        report["ok"] = False
+
+    KEY_STRINGS = ["0.000971", "0.10278", "0.17966", "+0.1613", "14.143", "0.975", "0.883", "1.313", "7.94", "6.34",
+                   "P023380", "effective n = 1 per condition", "exploratory descriptive separation",
+                   "0.8\u00b7ipTM + 0.2\u00b7pTM", "신규 33개 유전자에서 내부 반복단위의 인접 유사성 증가는 통계적으로 재현되지 않았다"]
+    md_text = open(os.path.join(PKG, "MANUSCRIPT.md"), encoding="utf-8").read()
+    md_keys_missing = [k for k in KEY_STRINGS if k not in md_text]
+    report["checks"]["manuscript_v110_content"] = {"required": len(KEY_STRINGS), "missing": md_keys_missing, "ok": not md_keys_missing}
+    if md_keys_missing:
+        report["ok"] = False
+
+    pdf_norm = " ".join(pdf_text.split())
+    PDF_KEYS = ["0.000971", "0.10278", "0.17966", "+0.1613", "14.143", "0.975", "0.883", "1.313", "7.94", "6.34", "P023380",
+                "0.8\u00b7ipTM + 0.2\u00b7pTM", "\ud0d0\uc0c9\uc801 \uae30\uc220 \ubd84\ub9ac", "\uc2e4\uc9c8 n = 1/\uc870\uac74"]
+    pdf_keys_missing = [k for k in PDF_KEYS if k not in pdf_norm]
+    report["checks"]["pdf_v110_content"] = {"required": len(PDF_KEYS), "missing": pdf_keys_missing, "ok": not pdf_keys_missing}
+    if pdf_keys_missing:
         report["ok"] = False
 
     secret_hits = {}
@@ -325,7 +363,7 @@ def main():
         git_report = {"repo": True, "n_commits": int(commits) if commits.isdigit() else commits, "HEAD": sha,
                       "status_clean": status == "", "tracked_files": len(tracked),
                       "branch": g("rev-parse", "--abbrev-ref", "HEAD")}
-        git_ok = git_report["status_clean"] and git_report["n_commits"] == 1
+        git_ok = git_report["status_clean"] and git_report["n_commits"] >= 1
     else:
         git_report = {"repo": False, "note": "no .git yet (commit after verification)"}
         git_ok = True

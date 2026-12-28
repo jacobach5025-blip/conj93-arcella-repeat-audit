@@ -1,6 +1,6 @@
 # #93 AF3 v3 입력 패키지 — README
 
-> **업데이트: 2026-12-28 16:31 KST**
+> **업데이트: 2026-12-28 22:00 KST**
 > **이 패키지에 포함된 실행 입력(6작업 × 5모델 = 30모델):** `af3_93_p021970_full_apo.json`(93001) · `af3_93_p021970_helixswap.json`(93002) · `af3_93_p021970_arrayshuffle.json`(93003) · `af3_93_p027270_full_apo.json`(93004) · `af3_93_p027270_helixswap.json`(93005) · `af3_93_p021970_domain_only.json`(93007). 각 파일은 원시 출력 폴더의 `job_request.json`과 parse-동일하다(`results/verified_numbers.json → input_checks`). Phase-1에서 계획한 `AF3_93_P021970_array_linker`(93006)는 **실행되지 않았고 이 패키지에 없다**. 아래 7작업 표는 Phase-1 시점의 계획 기록이다.
 >
 > 검증: `scripts/06_validate_af3_inputs.py` → `results/af3_validation.json` (오류 0)
