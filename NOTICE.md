@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-28 16:31 KST**
+**Version 1.0.0 · 업데이트: 2026-12-28 16:45 KST**
 
-> **Status note.** This is a **local preprint build** — `publish/conj93-arcella-repeat-audit/`, single local git commit; **no GitHub push, no Release, no Zenodo deposit; DOI pending (local build)**. **Six** AlphaFold Server single-chain jobs were executed by the author (each 5 models, 30 models in total): `AF3_93_P021970_full_apo` (seed **93001**), `AF3_93_P021970_helixswap` (seed **93002**), `AF3_93_P021970_arrayshuffle` (seed **93003**), `AF3_93_P027270_full_apo` (seed **93004**), `AF3_93_P027270_helixswap` (seed **93005**) and `AF3_93_P021970_domain_only` (seed **93007**), all `useStructureTemplate: false`.
+> **Status note.** This is a **public preprint package** — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit) (Release [`v1.0.0`](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0), id 500508616; tag → `f59b737`) · Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0 Version DOI [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392); Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391)). **Six** AlphaFold Server single-chain jobs were executed by the author (each 5 models, 30 models in total): `AF3_93_P021970_full_apo` (seed **93001**), `AF3_93_P021970_helixswap` (seed **93002**), `AF3_93_P021970_arrayshuffle` (seed **93003**), `AF3_93_P027270_full_apo` (seed **93004**), `AF3_93_P027270_helixswap` (seed **93005**) and `AF3_93_P021970_domain_only` (seed **93007**), all `useStructureTemplate: false`.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #93 (helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local preprint build (v1.0.0; DOI pending (local build)).
+This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #93 (helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release v1.0.0 (id 500508616) · Zenodo record 25709392 (Version DOI [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392); Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391)).
 
 ## 2. AI collaboration notice
 
@@ -38,3 +38,7 @@ Prior-work files were read for comparison only; their content remains under thei
 ## 6. Contact
 
 Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+
+---
+
+**업데이트: 2026-12-28 16:45 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25709392 (Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

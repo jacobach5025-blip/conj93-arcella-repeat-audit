@@ -1,10 +1,12 @@
-# #93 *Arcella intermedia* 15-aa helical-repeat 단백질 P021970 — 독립 컴퓨테이션 프리프린트 패키지: AF3 6조건 × 5모델 = 30모델 (template-free) (v1.0.0 로컬 빌드; DOI pending (local build))
+# #93 *Arcella intermedia* 15-aa helical-repeat 단백질 P021970 — 독립 컴퓨테이션 프리프린트 패키지: AF3 6조건 × 5모델 = 30모델 (template-free) (v1.0.0 공개 프리프린트; Zenodo Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391)
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25709392-brightgreen.svg)](https://doi.org/10.5281/zenodo.25709392)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25709391-blue.svg)](https://doi.org/10.5281/zenodo.25709391)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
 
-**업데이트: 2026-12-28 16:31 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **DOI pending (local build)** (로컬 전용 빌드 — 외부 push·Release·Zenodo/DOI 발행 없음) · 동반 방법론 프리프린트 [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)
+**업데이트: 2026-12-28 16:45 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392)** · **Concept DOI: [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
-**Status:** local preprint build — 단일 로컬 git 커밋; GitHub push, Release, Zenodo DOI 없음
+**Status:** 공개 프리프린트 — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0) (id 500508616) · Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0) · **동반 방법론 프리프린트: [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)**
 **Licence:** 문서·스크립트·그림·파생 데이터·입력 JSON CC BY 4.0 (`LICENSE`, `LICENSE-DATA`) · AF3 파생 지표는 AlphaFold Server Output Terms of Use (`terms_of_use.md`) — AF3 원시 출력(mmCIF·full-data·PAE 행렬·MSA)은 재배포하지 않음
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf) (16쪽) · **Audit notice:** [`NOTICE.md`](NOTICE.md) · **기계판독 수치:** [`results/verified_numbers.json`](results/verified_numbers.json)
 
@@ -69,8 +71,12 @@ python3 scripts/07_verify_package.py --write-manifest
 
 ## 4. 인용
 
-→ `CITATION.cff`. (DOI pending (local build); 동반 방법론 프리프린트 `10.5281/zenodo.25705162` 참조.)
+→ `CITATION.cff`. (v1.0.0 공개 프리프린트 — Version DOI [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392); Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391); 동반 방법론 프리프린트 [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162) 참조.)
 
 ## 5. 연락
 
 Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+
+---
+
+**업데이트: 2026-12-28 16:45 KST** · v1.0.0 공개 프리프린트 (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

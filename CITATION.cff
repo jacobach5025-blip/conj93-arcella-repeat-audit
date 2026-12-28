@@ -1,7 +1,7 @@
-# 업데이트: 2026-12-28 16:31 KST
-# Status: local preprint build — single local git commit; no GitHub push, no Release, no Zenodo deposit; DOI pending (local build)
+# 업데이트: 2026-12-28 16:45 KST
+# Status: published preprint — GitHub Release v1.0.0 (id 500508616) · Zenodo record 25709392 (v1.0.0) · Version DOI 10.5281/zenodo.25709392 · Concept DOI 10.5281/zenodo.25709391
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this local preprint record (v1.0.0; not peer reviewed; DOI pending (local build)) and the prior work it builds on: Claude Conjecture #93 (Version 1, 2026-12-17; https://conjectures.claude.com/genome-gazing/93), EukProt v3 (EP01124), the Ribeiro 2020 Arcella intermedia transcriptome, and the author's Phase-1 audit report (docs/phase1-audit-2026-12-28.md). Companion methodology preprint: doi:10.5281/zenodo.25705162."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; published preprint; Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391; Zenodo record https://zenodo.org/records/25709392; GitHub Release v1.0.0; not yet peer reviewed) and the prior work it builds on: Claude Conjecture #93 (Version 1, 2026-12-17; https://conjectures.claude.com/genome-gazing/93), EukProt v3 (EP01124), the Ribeiro 2020 Arcella intermedia transcriptome, and the author's Phase-1 audit report (docs/phase1-audit-2026-12-28.md). Companion methodology preprint: doi:10.5281/zenodo.25705162."
 type: software
 title: "Independent computational audit of Claude Conjecture #93 — Arcella intermedia 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap + P021970 domain-only)"
 abstract: >-
@@ -48,7 +48,8 @@ abstract: >-
   non-bonded heavy-atom pairs <2.0 A (minimum 2.08-2.53 A). Not tested: target
   binding (16-18 nt upstream target sequence, 408 editing sites, 62.7-kb mitogenome
   are not public), RNA vs dsDNA, shifted-site control, recognition code; no wet-lab
-  data; not peer reviewed. Local preprint build (v1.0.0; DOI pending (local build)).
+  data; not peer reviewed. Published preprint (v1.0.0; Version DOI 10.5281/zenodo.25709392;
+  Concept DOI 10.5281/zenodo.25709391).
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
@@ -73,6 +74,26 @@ keywords:
   - domain-only construct
   - ranking_score disorder trap
   - structural audit
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25709392 — Concept DOI (all versions): 10.5281/zenodo.25709391 — Zenodo record (v1.0.0): https://zenodo.org/records/25709392 — GitHub: https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit — Release v1.0.0 (id 500508616): https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 16:45 KST
+doi: "10.5281/zenodo.25709392"
+url: "https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25709392"
+    description: "Version DOI of v1.0.0 (this version; Zenodo record 25709392)"
+  - type: doi
+    value: "10.5281/zenodo.25709391"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25709392"
+    description: "Zenodo record (v1.0.0)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0 (id 500508616)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit"
+    description: "GitHub repository"
+repository-code: "https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit"
 references:
   - type: software
     title: "Claude Conjecture #93 — Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA (Version 1)"
@@ -89,3 +110,4 @@ references:
   - type: software
     title: "Independent Computational Auditing of AI-Generated Biological Conjectures: A 13-Preprint Protocol, Failure-Mode Taxonomy, and Corpus (companion methodology preprint)"
     doi: "10.5281/zenodo.25705162"
+# 업데이트: 2026-12-28 16:45 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

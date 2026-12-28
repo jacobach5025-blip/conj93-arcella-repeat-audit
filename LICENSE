@@ -5,4 +5,9 @@ scripts (scripts/), the figures (figures/), the derived data (results/) and the
 AF3 input JSON files (inputs/) to the extent they are authored works of the
 author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (local build; DOI pending), 2026-12-28.
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (published), 2026-12-28.
+업데이트: 2026-12-28 16:45 KST
+
+This package is a published preprint: GitHub Release v1.0.0 (id 500508616)
+and Zenodo record 25709392 (Version DOI 10.5281/zenodo.25709392; Concept DOI
+10.5281/zenodo.25709391; https://zenodo.org/records/25709392).

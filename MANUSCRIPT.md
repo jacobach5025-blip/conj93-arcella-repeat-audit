@@ -1,9 +1,9 @@
 # Independent computational audit of Claude Conjecture #93 — *Arcella intermedia* 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap)
 
-**업데이트: 2026-12-28 16:31 KST** · **Version 1.0.0 — local build (DOI pending (local build))** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**  
+**업데이트: 2026-12-28 16:45 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25709392)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**  
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)  
-**DOI:** DOI pending (local build) — this package has not been published, pushed or deposited; the companion methodology preprint is [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)  
-**Status:** local preprint build — single local git commit; no GitHub push, no Release, no Zenodo deposit  
+**DOI:** [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391); Zenodo record <https://zenodo.org/records/25709392>) — companion methodology preprint [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162)  
+**Status:** public preprint — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit), Release `v1.0.0` (id 500508616); Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0)  
 **Licence:** text, tables, figures CC BY 4.0 (`LICENSE`, `LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)  
 **Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/verified_numbers.json` · `results/models_20.csv` · `results/comparisons.csv` · `results/phase1_recheck.json` · `figures/` · `inputs/` · `scripts/` · `docs/phase1-audit-2026-12-28.md`
 
@@ -32,9 +32,9 @@
 | Title | Independent computational audit of Claude Conjecture #93 — *Arcella intermedia* 15-aa helical-repeat protein P021970: a six-condition, 30-model AlphaFold 3 template-free test (P021970 full-apo / helix-swap / array-shuffle ladder + independent homolog P027270 full-apo and helix-swap) |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
-| DOI | DOI pending (local build) · companion methodology preprint [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162) |
-| Status | local preprint build — single local git commit; no GitHub push, no Release, no Zenodo deposit |
-| **업데이트** | **업데이트: 2026-12-28 16:31 KST** |
+| DOI | [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392) (v1.0.0 Version DOI) · [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391) (Concept DOI) · companion methodology preprint [10.5281/zenodo.25705162](https://doi.org/10.5281/zenodo.25705162) |
+| Status | Public preprint — GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit), Release `v1.0.0` (id 500508616); Zenodo record [25709392](https://zenodo.org/records/25709392) (v1.0.0) |
+| **업데이트** | **업데이트: 2026-12-28 16:45 KST** |
 | Data date | 2026-12-28 (KST): Phase-1 snapshot (13:45–14:16 KST) + AF3 outputs (P021970 three arms; P027270 full apo and helix-swap; 6 folders × 5 models) |
 | Conjecture | Claude Conjecture #93, Version 1, released 2026-12-17T16:19:47Z, status conjecture (Open), content_sha256 `15046e6a66e90ce663ce717923eee8cf71f60970213826a82d094e97558aee7f` |
 | Representative proteins | `EP01124_Arcella_intermedia_P021970` (507 aa; 20 × 15-aa array; WYR 336; motif2 432) · `EP01124_Arcella_intermedia_P027270` (427 aa; 13 × 15-aa array; WYR 236; motif1 323; motif2 334) |
@@ -49,8 +49,8 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 16:31 KST** | First build of the #93 package (single local commit; DOI pending (local build)). Phase-1 recheck (EukProt v3 EP01124 re-scan: 406 motif2 proteins / 408 sites vs 50.52 expected = 8.08×; P021970 lag-15 phase 0 +4.21, shuffle −0.51; P027270 +5.50, shuffle −0.48; P021970[12:507] = Ribeiro 2020 Contig_6905 100%). Six AF3 conditions × 5 models = **30 models** (P021970 full apo 93001; helix-swap 93002; array-shuffle 93003; P027270 full apo 93004; P027270 helix-swap 93005; P021970 domain-only 93007), all template-free (`_ma_template` 0 rows). All metrics recomputed from mmCIF/full-data/summary confidences into `results/verified_numbers.json`. Figures 1–4 (300 dpi PNG + PDF), 30-model table (Appendix A), verdict table (Appendix B), Korean typeset `MANUSCRIPT_KO.pdf`. |
-| — | **업데이트: 2026-12-28 16:31 KST** | Document update timestamp — recorded identically on the cover, the document-information table, every page header/footer, this version history, README and CITATION.cff. |
+| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 16:45 KST** | First build of the #93 package (single commit; subsequently published as GitHub Release v1.0.0 (id 500508616, tag on `f59b737`) and Zenodo record 25709392 — v1.0.0 Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391). Phase-1 recheck (EukProt v3 EP01124 re-scan: 406 motif2 proteins / 408 sites vs 50.52 expected = 8.08×; P021970 lag-15 phase 0 +4.21, shuffle −0.51; P027270 +5.50, shuffle −0.48; P021970[12:507] = Ribeiro 2020 Contig_6905 100%). Six AF3 conditions × 5 models = **30 models** (P021970 full apo 93001; helix-swap 93002; array-shuffle 93003; P027270 full apo 93004; P027270 helix-swap 93005; P021970 domain-only 93007), all template-free (`_ma_template` 0 rows). All metrics recomputed from mmCIF/full-data/summary confidences into `results/verified_numbers.json`. Figures 1–4 (300 dpi PNG + PDF), 30-model table (Appendix A), verdict table (Appendix B), Korean typeset `MANUSCRIPT_KO.pdf`. |
+| — | **2026-12-28 16:45 KST** | Metadata update (DOI recorded): v1.0.0 published as GitHub Release (id 500508616) and Zenodo record 25709392 (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) in README, CITATION.cff, NOTICE, MANUSCRIPT, LICENSE and LICENSE-DATA — metadata only; scientific text, numbers, scripts, figures and PDF unchanged. Document update timestamp recorded identically on the cover, the document-information table, every page header/footer, this version history, README and CITATION.cff. |
 
 ---
 
@@ -313,6 +313,7 @@ The conjecture's target-binding claim cannot be tested with public data. The 16�
 
 ## 6. Data and Code Availability
 
+- **Package:** `publish/conj93-arcella-repeat-audit/` — public preprint: GitHub [jacobach5025-blip/conj93-arcella-repeat-audit](https://github.com/jacobach5025-blip/conj93-arcella-repeat-audit), Release v1.0.0 (id 500508616); Zenodo v1.0.0 Version DOI [10.5281/zenodo.25709392](https://doi.org/10.5281/zenodo.25709392) (Concept DOI [10.5281/zenodo.25709391](https://doi.org/10.5281/zenodo.25709391); record [25709392](https://zenodo.org/records/25709392)).  
 - **Single derived-number file:** `results/verified_numbers.json` — 30-model rows, per-condition ranges/means, 70 pairwise comparisons, the ranking_score trap analysis, clash audit, Phase-1 recheck, helix-window pLDDT and boundary sensitivity.  
 - **Tables:** `results/models_30.csv` (30 rows), `results/comparisons.csv`, `results/phase1_recheck.json`, `results/residue_profiles.json`, `results/sha256_manifest.txt`.  
 - **Scripts:** `scripts/01_analyze_af3_30models.py` (recomputation; `--af3-root` sets the raw AF3 output path), `scripts/02_make_fig1_periodicity_architecture.py`, `scripts/03_make_fig2_ladder.py`, `scripts/04_make_fig3_ranking_trap.py`, `scripts/04b_make_fig4_domain_only.py`, `scripts/05_write_manuscript_md.py`, `scripts/06_build_ko_pdf.py`, `scripts/07_verify_package.py`, `scripts/README.md`.  
@@ -407,5 +408,5 @@ F = P021970 full apo (93001); H = P021970 helix-swap (93002); S = P021970 array-
 
 ---
 
-*업데이트: 2026-12-28 16:31 KST · v1.0.0 (local build; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · All numbers recomputed by `scripts/01_analyze_af3_30models.py` into `results/verified_numbers.json`.*
+*업데이트: 2026-12-28 16:45 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25709392; Concept DOI 10.5281/zenodo.25709391) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · All numbers recomputed by `scripts/01_analyze_af3_30models.py` into `results/verified_numbers.json`.*
 
